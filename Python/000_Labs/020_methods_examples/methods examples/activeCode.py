@@ -19,3 +19,12 @@ print()
 
 name = input("Please enter the name of the bday person: ")
 hB2UName(name)
+
+MCdeltaTl()
+print()
+print()
+print()
+
+print("What's the calorimetry equation?")
+eman= input("What's your name?")
+MCdeltaT(eman)

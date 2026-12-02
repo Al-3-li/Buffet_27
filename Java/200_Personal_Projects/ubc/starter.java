@@ -7,7 +7,7 @@ class starter {
         System.out.println("Please choose a catagory to visit: ");
         System.out.println("I. Farbe");
         System.out.println("II.Gambling");
-        System.out.println("III.")
+        System.out.println("III.");
         String cat= DX.next();
 
         if (cat.equals("Farbe")){
